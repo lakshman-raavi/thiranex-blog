@@ -1,0 +1,1 @@
+export default function PostEditor(){return <div>Editor</div>}
